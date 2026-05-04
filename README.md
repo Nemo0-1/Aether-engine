@@ -19,4 +19,4 @@ Aether is a high-performance orchestration dashboard designed for the next gener
 
 Right now, the simulation is local state, but the architecture is ready to be connected to a WebSocket or a Python backend (like LangGraph or CrewAI). The Trace interface in types/index.ts is already designed to match standard LLM log formats.
 
-- Thank you for checking out my work as i progress in coding i want present more complex projects that wouldn't be imaginable. Enjoy! -FMJ
+- Thank you for checking out my work as i progress in coding i want to present more complex projects that wouldn't be imaginable. Enjoy! -FMJ
